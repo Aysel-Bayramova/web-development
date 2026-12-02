@@ -1,0 +1,435 @@
+
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Veb saytların yaradılması və yayılması üsulları haqqında ətraflı məlumat.">
+    <title>WEBDEV | Veb Texnologiyaları</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="#home" class="logo">WEB<span>DEV.</span></a>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Ana səhifə</a></li>
+            <li><a href="#technologies">Texnologiyalar</a></li>
+            <li><a href="#process">Hazırlanma</a></li>
+            <li><a href="#publishing">Yayımlanma</a></li>
+            <li><a href="#quiz">Test</a></li>
+        </ul>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+    </nav>
+</header>
+
+<main>
+
+<!-- ANA SƏHİFƏ -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="subtitle">İNTERNET TEXNOLOGİYALARI</p>
+
+        <h1>Veb saytların <span>yaradılması</span> və yayılması üsulları</h1>
+
+        <p class="hero-text">
+            Rəqəmsal dünyanın əsasını təşkil edən veb texnologiyalarını
+            tanıyaq. Saytların necə hazırlandığını, işlədiyini və
+            internetdə necə yayımlandığını öyrənək.
+        </p>
+
+        <a href="#technologies" class="main-btn">
+            Kəşf etməyə başla →
+        </a>
+    </div>
+
+    <div class="hero-visual">
+        <div class="code-card">
+            <div class="code-header">
+                <span></span><span></span><span></span>
+                <p>website.html</p>
+            </div>
+
+            <div class="code-body">
+                <p><span class="pink">&lt;html&gt;</span></p>
+                <p class="indent"><span class="blue">&lt;head&gt;</span></p>
+                <p class="indent2">Mənim veb saytım</p>
+                <p class="indent"><span class="blue">&lt;/head&gt;</span></p>
+                <p class="indent"><span class="purple">&lt;body&gt;</span></p>
+                <p class="indent2">Salam, dünya!</p>
+                <p class="indent"><span class="purple">&lt;/body&gt;</span></p>
+                <p><span class="pink">&lt;/html&gt;</span></p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ÜMUMİ MƏLUMAT -->
+<section class="section" id="about">
+    <div class="section-heading">
+        <p class="subtitle">ÜMUMİ MƏLUMAT</p>
+        <h2>Veb sayt nədir?</h2>
+        <p>
+            Veb sayt internet vasitəsilə istifadəçilərə təqdim olunan
+            bir-biri ilə əlaqəli veb səhifələr toplusudur.
+        </p>
+    </div>
+
+    <div class="about-content">
+        <p>
+            Veb saytlar müxtəlif məqsədlər üçün yaradılır. Onlar
+            məlumat paylaşmaq, təhsil vermək, məhsul satmaq,
+            ünsiyyət qurmaq və xidmət göstərmək üçün istifadə olunur.
+            İstifadəçilər veb saytlara brauzer vasitəsilə daxil olurlar.
+        </p>
+        <p>
+            Saytın hazırlanması zamanı onun məqsədi, dizaynı,
+            funksiyaları və istifadəçi rahatlığı nəzərə alınır.
+            Hazır sayt isə xüsusi serverdə yerləşdirilərək internetdə
+            yayımlanır.
+        </p>
+    </div>
+</section>
+
+<!-- TEXNOLOGİYALAR -->
+<section class="section" id="technologies">
+    <div class="section-heading">
+        <p class="subtitle">ƏSAS TEXNOLOGİYALAR</p>
+        <h2>Veb sayt hansı dillərlə yaradılır?</h2>
+        <p>
+            Müasir veb saytların hazırlanmasında üç əsas texnologiyadan
+            istifadə olunur.
+        </p>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="card-icon">🌐</div>
+            <h3>HTML</h3>
+            <p>
+                HTML veb səhifənin strukturunu yaradan işarələmə dilidir.
+                Başlıqlar, abzaslar, şəkillər, keçidlər və cədvəllər
+                HTML teqləri vasitəsilə əlavə olunur.
+            </p>
+            <span>Saytın strukturu</span>
+            <pre><code>&lt;h1&gt;Salam dünya!&lt;/h1&gt;</code></pre>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">🎨</div>
+            <h3>CSS</h3>
+            <p>
+                CSS veb səhifənin görünüşünü formalaşdırır. Rənglər,
+                şriftlər, ölçülər, elementlərin yerləşməsi və
+                animasiyalar CSS vasitəsilə tənzimlənir.
+            </p>
+            <span>Saytın dizaynı</span>
+            <pre><code>h1 { color: purple; }</code></pre>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">⚡</div>
+            <h3>JavaScript</h3>
+            <p>
+                JavaScript sayta interaktivlik və funksionallıq əlavə edir.
+                Düymələrin işləməsi, menyular, testlər və dinamik
+                məzmun bu dil vasitəsilə hazırlanır.
+            </p>
+            <span>Saytın funksionallığı</span>
+            <pre><code>alert("Salam!");</code></pre>
+        </div>
+
+    </div>
+
+    <div class="info-banner">
+        <h3>Bu üç texnologiya necə işləyir?</h3>
+        <p>
+            HTML saytın skeletini yaradır, CSS ona görünüş verir,
+            JavaScript isə interaktiv funksiyalar əlavə edir.
+            Birlikdə istifadə olunduqda tam funksional veb səhifə
+            hazırlamaq mümkün olur.
+        </p>
+    </div>
+</section>
+
+<!-- SAYTIN HAZIRLANMASI -->
+<section class="section process-section" id="process">
+    <div class="section-heading">
+        <p class="subtitle">HAZIRLANMA PROSESİ</p>
+        <h2>Veb sayt necə hazırlanır?</h2>
+        <p>
+            Saytın yaradılması bir neçə ardıcıl mərhələdən ibarətdir.
+        </p>
+    </div>
+
+    <div class="steps">
+
+        <div class="step">
+            <b>01</b>
+            <h3>Planlaşdırma</h3>
+            <p>
+                Saytın məqsədi, hədəf auditoriyası və əsas funksiyaları
+                müəyyən edilir.
+            </p>
+        </div>
+
+        <div class="step">
+            <b>02</b>
+            <h3>Dizayn</h3>
+            <p>
+                Səhifələrin quruluşu, rənglər, şriftlər və istifadəçi
+                interfeysi hazırlanır.
+            </p>
+        </div>
+
+        <div class="step">
+            <b>03</b>
+            <h3>Proqramlaşdırma</h3>
+            <p>
+                HTML, CSS və JavaScript vasitəsilə saytın strukturu,
+                görünüşü və funksiyaları yaradılır.
+            </p>
+        </div>
+
+        <div class="step">
+            <b>04</b>
+            <h3>Sınaq və yoxlama</h3>
+            <p>
+                Sayt müxtəlif brauzerlərdə və cihazlarda yoxlanılır,
+                aşkar edilən səhvlər düzəldilir.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- YAYIMLANMA -->
+<section class="section" id="publishing">
+    <div class="section-heading">
+        <p class="subtitle">SAYTIN İNTERNETDƏ YAYIMLANMASI</p>
+        <h2>Veb sayt necə yayımlanır?</h2>
+        <p>
+            Hazırlanmış saytın digər istifadəçilər üçün əlçatan olması
+            üçün internetdə yerləşdirilməsi lazımdır.
+        </p>
+    </div>
+
+    <div class="hosting-grid">
+
+        <div class="hosting-card">
+            <h3>🌍 Domen adı</h3>
+            <p>
+                Domen saytın internetdəki unikal ünvanıdır.
+                İstifadəçilər bu ünvan vasitəsilə sayta daxil olurlar.
+                Məsələn: example.com.
+            </p>
+        </div>
+
+        <div class="hosting-card">
+            <h3>🖥️ Hosting xidməti</h3>
+            <p>
+                Hosting saytın fayllarının serverdə saxlanılmasını
+                və internet istifadəçilərinə təqdim edilməsini təmin edir.
+            </p>
+        </div>
+
+        <div class="hosting-card">
+            <h3>☁️ Veb server</h3>
+            <p>
+                Veb server brauzerdən gələn sorğuları qəbul edir,
+                emal edir və lazımi veb səhifələri istifadəçiyə göndərir.
+            </p>
+        </div>
+
+        <div class="hosting-card">
+            <h3>🚀 GitHub Pages</h3>
+            <p>
+                GitHub Pages HTML, CSS və JavaScript ilə hazırlanmış
+                statik saytları internetdə yayımlamağa imkan verən
+                pulsuz xidmətdir.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- YAYIMLANMA ÜSULLARI -->
+<section class="section methods-section" id="methods">
+    <div class="section-heading">
+        <p class="subtitle">YAYIMLANMA ÜSULLARI</p>
+        <h2>Saytlar hansı üsullarla yayımlanır?</h2>
+        <p>
+            Veb saytları internetdə yerləşdirmək üçün müxtəlif
+            platforma və texnologiyalardan istifadə edilir.
+        </p>
+    </div>
+
+    <div class="method-list">
+
+        <div class="method-item">
+            <span>01</span>
+            <div>
+                <h3>FTP vasitəsilə yayımlanma</h3>
+                <p>
+                    FTP faylların kompüterdən veb serverə ötürülməsi
+                    üçün istifadə olunan protokoldur.
+                </p>
+            </div>
+        </div>
+
+        <div class="method-item">
+            <span>02</span>
+            <div>
+                <h3>Hosting vasitəsilə yayımlanma</h3>
+                <p>
+                    Saytın faylları hosting serverinə yerləşdirilir
+                    və domen vasitəsilə istifadəçilərə təqdim olunur.
+                </p>
+            </div>
+        </div>
+
+        <div class="method-item">
+            <span>03</span>
+            <div>
+                <h3>GitHub Pages vasitəsilə yayımlanma</h3>
+                <p>
+                    Layihənin faylları GitHub repository-sinə yüklənir
+                    və GitHub Pages aktivləşdirilərək sayt yayımlanır.
+                </p>
+            </div>
+        </div>
+
+        <div class="method-item">
+            <span>04</span>
+            <div>
+                <h3>Bulud platformaları vasitəsilə yayımlanma</h3>
+                <p>
+                    Bulud platformaları saytların internetdə
+                    saxlanılması və istifadəçilərə təqdim edilməsi
+                    üçün müasir imkanlar yaradır.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- RESPONSIVE DİZAYN -->
+<section class="section" id="responsive">
+    <div class="section-heading">
+        <p class="subtitle">MÜASİR VEB DİZAYN</p>
+        <h2>Responsive Web Design nədir?</h2>
+        <p>
+            Responsive dizayn saytın müxtəlif ekran ölçülərinə
+            avtomatik uyğunlaşmasını təmin edir.
+        </p>
+    </div>
+
+    <div class="about-content">
+        <p>
+            Bu yanaşma sayəsində veb sayt kompüter, planşet və
+            mobil telefonlarda rahat istifadə olunur. Ekranın
+            ölçüsünə uyğun olaraq mətnlər, şəkillər, menyular və
+            digər elementlərin yerləşməsi dəyişir.
+        </p>
+        <p>
+            Responsive dizaynın hazırlanmasında CSS Media Queries,
+            Flexbox və Grid kimi vasitələrdən istifadə edilir.
+        </p>
+    </div>
+</section>
+
+<!-- TEST -->
+<section class="section quiz-section" id="quiz">
+    <div class="section-heading">
+        <p class="subtitle">BİLİKLƏRİNİ YOХLA</p>
+        <h2>Öyrəndiklərini yoxla!</h2>
+        <p>
+            Sualları cavablandır və mövzu üzrə biliklərini sına.
+        </p>
+    </div>
+
+    <div class="quiz-box">
+        <div class="quiz-top">
+            <span id="questionNumber">Sual 1 / 5</span>
+            <span id="score">Xal: 0</span>
+        </div>
+
+        <div class="progress-bar">
+            <div id="progress"></div>
+        </div>
+
+        <h3 id="question">Saytın strukturunu hansı texnologiya yaradır?</h3>
+
+        <div class="quiz-options" id="quizOptions">
+            <button class="answer" data-index="0">CSS</button>
+            <button class="answer" data-index="1">HTML</button>
+            <button class="answer" data-index="2">JavaScript</button>
+        </div>
+
+        <p id="quizResult">Cavabını seç.</p>
+
+        <button class="main-btn" id="nextQuestion" disabled>
+            Növbəti sual →
+        </button>
+
+        <div id="quizFinish" hidden>
+            <h3>Test tamamlandı!</h3>
+            <p id="finalScore"></p>
+            <button class="main-btn" id="restartQuiz">Yenidən başla</button>
+        </div>
+    </div>
+</section>
+
+<!-- HAQQIMIZDA -->
+<section class="section" id="project">
+    <div class="section-heading">
+        <p class="subtitle">LAYİHƏ HAQQINDA</p>
+        <h2>Bu layihənin məqsədi</h2>
+        <p>
+            Bu veb sayt İnternet texnologiyaları fənni üzrə
+            hazırlanmış tədris layihəsidir.
+        </p>
+    </div>
+
+    <div class="about-content">
+        <p>
+            Layihənin əsas məqsədi veb saytların yaradılması,
+            dizayn edilməsi və internetdə yayımlanması prosesini
+            izah etməkdir. Saytın hazırlanmasında HTML, CSS və
+            JavaScript texnologiyalarından istifadə edilmişdir.
+        </p>
+        <p>
+            Layihə vasitəsilə veb proqramlaşdırmanın əsas
+            prinsipləri və müasir veb texnologiyalarının tətbiqi
+            nümayiş etdirilir.
+        </p>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <a href="#home" class="logo">WEB<span>DEV.</span></a>
+
+    <p>Veb saytların yaradılması və yayılması üsulları</p>
+    <p>İnternet texnologiyaları fənni üzrə layihə</p>
+
+    <div class="footer-links">
+        <a href="#home">Ana səhifə</a>
+        <a href="#technologies">Texnologiyalar</a>
+        <a href="#publishing">Yayımlanma</a>
+        <a href="#quiz">Test</a>
+    </div>
+
+    <p class="copyright">© 2026 WEBDEV. Bütün hüquqlar qorunur.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
